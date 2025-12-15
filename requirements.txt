@@ -1,0 +1,23 @@
+# User Analytics Data Warehouse Dependencies
+
+# Database
+psycopg2-binary>=2.9.9
+
+# Data Processing
+pandas>=2.0.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# Data Validation
+pydantic>=2.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Optional: Orchestration
+# prefect>=2.14.0
+
+# Optional: Data Quality
+# great-expectations>=0.18.0
